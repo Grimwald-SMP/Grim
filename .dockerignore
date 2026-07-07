@@ -1,0 +1,22 @@
+# Secrets — passed at runtime via env_file, never baked into the image
+.env*
+
+# VCS / tooling
+.git
+.gitignore
+.claude
+
+# Runtime artifacts
+__pycache__
+**/__pycache__
+logs
+backups
+keys
+assets/graphs
+availability.png
+*.sqlite
+
+# Docker files themselves
+Dockerfile
+docker-compose.yml
+.dockerignore
