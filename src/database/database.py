@@ -19,6 +19,7 @@ class Database:
         self.users = self.db.users
         self.votes = self.db.votes
         self.views = self.db.views
+        self.ctf_players = self.db.ctf_players
 
 
 if config.mongo_uri is None:
