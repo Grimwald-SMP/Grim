@@ -34,6 +34,7 @@ class Config:
         self.roles = {}
         # Random
         self.default_version = "1.21.11"
+        self.ctf = {}
         # Colors & Emojis
         self.colors = {}
         self.emojis = {}

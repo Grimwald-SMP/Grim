@@ -1,4 +1,5 @@
 rich
+numpy
 pillow
 pyyaml
 pymongo

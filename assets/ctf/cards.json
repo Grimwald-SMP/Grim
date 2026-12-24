@@ -1,0 +1,732 @@
+{
+ "columns": 13,
+ "backs": {
+  "melee": 86,
+  "ranged": 87,
+  "consumable": 88,
+  "legendary": 89,
+  "killstreak": 90
+ },
+ "cards": [
+  {
+   "id": "backstab_diamond_knife",
+   "name": "Backstab Diamond Knife",
+   "type": "melee",
+   "price": 5,
+   "text": "A Diamond Knife that does 1.5x damage when you hit someone from behind",
+   "slot": 0
+  },
+  {
+   "id": "blood_thirsty_blade",
+   "name": "Blood Thirsty Blade",
+   "type": "melee",
+   "price": 6,
+   "text": "A diamond sword that heals you 2 hearts whenever you kill someone with it. It breaks after 4 kills",
+   "slot": 1
+  },
+  {
+   "id": "diamond_axe",
+   "name": "Diamond Axe",
+   "type": "melee",
+   "price": 5,
+   "text": "+1 Diamond Axe",
+   "slot": 2
+  },
+  {
+   "id": "diamond_knife",
+   "name": "Diamond Knife",
+   "type": "melee",
+   "price": 4,
+   "text": "Low damage, but a faster swing than a sword",
+   "slot": 3
+  },
+  {
+   "id": "diamond_spear",
+   "name": "Diamond Spear",
+   "type": "melee",
+   "price": 5,
+   "text": "+1 Diamond Spear",
+   "slot": 4
+  },
+  {
+   "id": "diamond_sword",
+   "name": "Diamond Sword",
+   "type": "melee",
+   "price": 5,
+   "text": "+1 Diamond Sword, in place of your iron sword",
+   "slot": 5
+  },
+  {
+   "id": "fang",
+   "name": "Fang",
+   "type": "melee",
+   "price": 5,
+   "text": "+1 Fang, in place of your iron sword: a diamond sword with a 25% chance to give whoever it hits Poison II for 3 seconds",
+   "slot": 6
+  },
+  {
+   "id": "glass_shield",
+   "name": "Glass Shield",
+   "type": "melee",
+   "price": 5,
+   "text": "Right click to put up a Glass Shield: a forcefield around you that takes the first hit from any enemy, from any side, then shatters. It lasts until then, even if you die",
+   "slot": 7
+  },
+  {
+   "id": "knockback_diamond_sword",
+   "name": "Knockback Diamond Sword",
+   "type": "melee",
+   "price": 6,
+   "text": "+1 Knockback II Diamond Sword",
+   "slot": 8
+  },
+  {
+   "id": "lunge_diamond_spear",
+   "name": "Lunge Diamond Spear",
+   "type": "melee",
+   "price": 6,
+   "text": "+1 Lunge II Diamond Spear",
+   "slot": 9
+  },
+  {
+   "id": "netherite_axe",
+   "name": "Netherite Axe",
+   "type": "melee",
+   "price": 7,
+   "text": "+1 Netherite Axe",
+   "slot": 10
+  },
+  {
+   "id": "netherite_knife",
+   "name": "Netherite Knife",
+   "type": "melee",
+   "price": 6,
+   "text": "Medium damage, but a faster swing than a sword",
+   "slot": 11
+  },
+  {
+   "id": "netherite_spear",
+   "name": "Netherite Spear",
+   "type": "melee",
+   "price": 7,
+   "text": "+1 Netherite Spear",
+   "slot": 12
+  },
+  {
+   "id": "netherite_sword",
+   "name": "Netherite Sword",
+   "type": "melee",
+   "price": 7,
+   "text": "+1 Netherite Sword, in place of your iron sword",
+   "slot": 13
+  },
+  {
+   "id": "shield",
+   "name": "Round Shield",
+   "type": "melee",
+   "price": 3,
+   "text": "Blocks 60% of each hit, over a narrower area than a normal shield, and axes disable it for longer",
+   "slot": 14
+  },
+  {
+   "id": "sharpened_diamond_axe",
+   "name": "Sharpened Diamond Axe",
+   "type": "melee",
+   "price": 6,
+   "text": "+1 Sharpness II Diamond Axe",
+   "slot": 15
+  },
+  {
+   "id": "sharpened_diamond_sword",
+   "name": "Sharpened Diamond Sword",
+   "type": "melee",
+   "price": 6,
+   "text": "+1 Sharpness II Diamond Sword, in place of your iron sword",
+   "slot": 16
+  },
+  {
+   "id": "spectral_deflection",
+   "name": "Spectral Deflection",
+   "type": "melee",
+   "price": 5,
+   "text": "Right click to put up a forcefield for 30 seconds that turns back every projectile shot at you, Wrath bolts included (melee hits still land). Enemies whose shots hit it glow for 5 seconds",
+   "slot": 17
+  },
+  {
+   "id": "spiked_shield",
+   "name": "Spiked Shield",
+   "type": "melee",
+   "price": 5,
+   "text": "A Round Shield that bashes the enemy in front of you for low damage and knocks them back when you press swap hands (F) with it in your offhand. Every 8 seconds",
+   "slot": 18
+  },
+  {
+   "id": "tower_shield",
+   "name": "Tower Shield",
+   "type": "melee",
+   "price": 5,
+   "text": "Right click to equip a Tower Shield (a full shield) in your offhand, lost when you die. Whatever was there goes into your inventory",
+   "slot": 19
+  },
+  {
+   "id": "absorbing_shuriken",
+   "name": "Absorbing Shuriken",
+   "type": "ranged",
+   "price": 5,
+   "text": "+3 Absorbing Shuriken: throwing stars for low damage. Hitting an enemy with one gives you Absorption I for 20 seconds; each hit while you have Absorption adds a level and 10 more seconds. They can't be picked up once thrown",
+   "slot": 20
+  },
+  {
+   "id": "anti_knockback_bow",
+   "name": "Anti Knockback Bow",
+   "type": "ranged",
+   "price": 3,
+   "text": "A bow whose arrows don't knock back the players they hit",
+   "slot": 21
+  },
+  {
+   "id": "crossbow",
+   "name": "Crossbow",
+   "type": "ranged",
+   "price": 3,
+   "text": "+1 Crossbow",
+   "slot": 22
+  },
+  {
+   "id": "diamond_throwing_knives",
+   "name": "Diamond Throwing Knives",
+   "type": "ranged",
+   "price": 5,
+   "text": "+4 Diamond Throwing Knives: throwing knives for medium damage. They can't be picked up once thrown",
+   "slot": 23
+  },
+  {
+   "id": "diamond_tomahawks",
+   "name": "Diamond Tomahawks",
+   "type": "ranged",
+   "price": 6,
+   "text": "+4 Diamond Tomahawks: throwing axes for medium damage. They can't be picked up once thrown",
+   "slot": 24
+  },
+  {
+   "id": "explosive_rockets",
+   "name": "Explosive Rockets",
+   "type": "ranged",
+   "price": 5,
+   "text": "+4 Explosive Rockets, shot from a crossbow",
+   "slot": 25
+  },
+  {
+   "id": "extra_explosive_rockets",
+   "name": "Extra Explosive Rockets",
+   "type": "ranged",
+   "price": 6,
+   "text": "+2 Extra Explosive Rockets, shot from a crossbow",
+   "slot": 26
+  },
+  {
+   "id": "freeze_shot",
+   "name": "Freeze Shot",
+   "type": "ranged",
+   "price": 5,
+   "text": "+1 Freeze Shot, in place of your bow: a bow whose arrows have a 25% chance to give Slowness II for 10 seconds",
+   "slot": 27
+  },
+  {
+   "id": "harming_arrows",
+   "name": "Harming Arrows",
+   "type": "ranged",
+   "price": 4,
+   "text": "+8 Harming Arrows",
+   "slot": 28
+  },
+  {
+   "id": "longbow",
+   "name": "Longbow",
+   "type": "ranged",
+   "price": 4,
+   "text": "High damage, and arrows fly straight with no drop. It's slower to draw, only fires fully drawn, and does next to nothing within 8 blocks",
+   "slot": 29
+  },
+  {
+   "id": "lucky_anti_knockback_bow",
+   "name": "Lucky Anti Knockback Bow",
+   "type": "ranged",
+   "price": 5,
+   "text": "An Anti Knockback Bow whose arrows have a 25% chance to do 50% more damage",
+   "slot": 30
+  },
+  {
+   "id": "poison_arrows",
+   "name": "Poison Arrows",
+   "type": "ranged",
+   "price": 5,
+   "text": "+8 Poison Arrows (10 seconds)",
+   "slot": 31
+  },
+  {
+   "id": "powerful_punch_bow",
+   "name": "Powerful Punch Bow",
+   "type": "ranged",
+   "price": 6,
+   "text": "+1 Power II Punch II Bow",
+   "slot": 32
+  },
+  {
+   "id": "punch_bow",
+   "name": "Punch Bow",
+   "type": "ranged",
+   "price": 4,
+   "text": "+1 Punch II Bow",
+   "slot": 33
+  },
+  {
+   "id": "quick_charge_crossbow",
+   "name": "Quick Charge Crossbow",
+   "type": "ranged",
+   "price": 4,
+   "text": "+1 Quick Charge III Crossbow",
+   "slot": 34
+  },
+  {
+   "id": "recon_arrows",
+   "name": "Recon Arrows",
+   "type": "ranged",
+   "price": 4,
+   "text": "+16 Recon Arrows: spectral arrows that make the whole enemy team glow when one of them is hit",
+   "slot": 35
+  },
+  {
+   "id": "repeater_crossbow",
+   "name": "Repeater Crossbow",
+   "type": "ranged",
+   "price": 5,
+   "text": "Loading takes 3 arrows (not rockets), which it fires one after another",
+   "slot": 36
+  },
+  {
+   "id": "returning_throwing_knife",
+   "name": "Returning Throwing Knife",
+   "type": "ranged",
+   "price": 6,
+   "text": "A throwing knife for medium damage, with Loyalty III: it comes back to you after every throw, and can be thrown every 5 seconds",
+   "slot": 37
+  },
+  {
+   "id": "returning_throwing_spear",
+   "name": "Returning Throwing Spear",
+   "type": "ranged",
+   "price": 7,
+   "text": "A Throwing Spear with Loyalty III: it comes back to you after every throw, and can be thrown every 5 seconds",
+   "slot": 38
+  },
+  {
+   "id": "returning_tomahawk",
+   "name": "Returning Tomahawk",
+   "type": "ranged",
+   "price": 7,
+   "text": "A throwing axe for medium damage, with Loyalty III: it comes back to you after every throw, and can be thrown every 10 seconds",
+   "slot": 39
+  },
+  {
+   "id": "slingshot",
+   "name": "Slingshot",
+   "type": "ranged",
+   "price": 3,
+   "text": "Shoots with Punch II knockback, but low damage. Needs no arrows",
+   "slot": 40
+  },
+  {
+   "id": "spectral_arrows",
+   "name": "Spectral Arrows",
+   "type": "ranged",
+   "price": 2,
+   "text": "+16 Spectral Arrows",
+   "slot": 41
+  },
+  {
+   "id": "throwing_spear",
+   "name": "Throwing Spear",
+   "type": "ranged",
+   "price": 6,
+   "text": "Thrown for high damage. Only you can pick it up once thrown, and you get it back if you die",
+   "slot": 42
+  },
+  {
+   "id": "wind_charge_launcher",
+   "name": "Wind Charge Launcher",
+   "type": "ranged",
+   "price": 5,
+   "text": "Holds 3 wind charges, fired a moment apart. Once all 3 are used, it recharges all of them after 60 seconds",
+   "slot": 43
+  },
+  {
+   "id": "wind_charges",
+   "name": "Wind Charges",
+   "type": "ranged",
+   "price": 3,
+   "text": "+3 Wind Charges",
+   "slot": 44
+  },
+  {
+   "id": "bloodlust_potion",
+   "name": "Bloodlust Potion",
+   "type": "consumable",
+   "price": 4,
+   "text": "Strength I for 30 seconds. Each kill while it lasts adds 10 more seconds",
+   "slot": 45
+  },
+  {
+   "id": "cleanse",
+   "name": "Cleanse",
+   "type": "consumable",
+   "price": 3,
+   "text": "+2 Cleanse: right click to use it straight away: clears all your bad effects (Sticky Bombs included) and keeps the good ones",
+   "slot": 46
+  },
+  {
+   "id": "decoy_potion",
+   "name": "Decoy Potion",
+   "type": "consumable",
+   "price": 5,
+   "text": "An Invisibility Potion that also sends a decoy of you walking 10 blocks the way you're facing, before it vanishes. Hitting the decoy pops it",
+   "slot": 47
+  },
+  {
+   "id": "diamond_apple",
+   "name": "Diamond Apples",
+   "type": "consumable",
+   "price": 5,
+   "text": "+2 Diamond Apples: golden apples that also give Resistance I for 10 seconds",
+   "slot": 48
+  },
+  {
+   "id": "faster_swiftness_potions",
+   "name": "Faster Swiftness Potions",
+   "type": "consumable",
+   "price": 3,
+   "text": "+3 Swiftness II Potions (20 seconds)",
+   "slot": 49
+  },
+  {
+   "id": "golden_apples",
+   "name": "Golden Apples",
+   "type": "consumable",
+   "price": 4,
+   "text": "+2 Golden Apples",
+   "slot": 50
+  },
+  {
+   "id": "infectious_swiftness_potions",
+   "name": "Infectious Swiftness Potions",
+   "type": "consumable",
+   "price": 4,
+   "text": "+2 Infectious Swiftness Potions: speed I for 30 seconds. Meanwhile, any teammate you come within 5 blocks of gets Speed I for 15 seconds, again once theirs runs out",
+   "slot": 51
+  },
+  {
+   "id": "invisibility_potion",
+   "name": "Invisibility Potion",
+   "type": "consumable",
+   "price": 3,
+   "text": "Invisible for 30 seconds, armour included (a flag you're carrying still shows, and so do the potion's bubbles)",
+   "slot": 52
+  },
+  {
+   "id": "jump_boost_potions",
+   "name": "Jump Boost Potions",
+   "type": "consumable",
+   "price": 2,
+   "text": "+3 Jump Boost Potions",
+   "slot": 53
+  },
+  {
+   "id": "luck_potion",
+   "name": "Luck Potion",
+   "type": "consumable",
+   "price": 5,
+   "text": "For 30 seconds, each hit from another player has a 25% chance to do no damage",
+   "slot": 54
+  },
+  {
+   "id": "milk_buckets",
+   "name": "Milk Buckets",
+   "type": "consumable",
+   "price": 2,
+   "text": "+3 Milk Buckets",
+   "slot": 55
+  },
+  {
+   "id": "rage_potion",
+   "name": "Rage Potion",
+   "type": "consumable",
+   "price": 4,
+   "text": "Strength II for 10 seconds, but you take 50% more damage while it lasts",
+   "slot": 56
+  },
+  {
+   "id": "slowness_pool",
+   "name": "Slowness Pool",
+   "type": "consumable",
+   "price": 4,
+   "text": "+2 Lingering Slowness Potions: thrown, they leave a cloud that gives any enemy in it Slowness I for 30 seconds",
+   "slot": 57
+  },
+  {
+   "id": "blindness_potions",
+   "name": "Splash Blindness Potions",
+   "type": "consumable",
+   "price": 4,
+   "text": "+2 Splash Blindness Potions: gives Blindness (no sprinting) for 10 seconds. Anyone further than 5 blocks away is hidden from whoever it hits, name tag and glow included",
+   "slot": 58
+  },
+  {
+   "id": "darkness_potions",
+   "name": "Splash Darkness Potions",
+   "type": "consumable",
+   "price": 3,
+   "text": "+2 Splash Darkness Potions: gives Darkness for 10 seconds. Anyone further than about 15 blocks away is hidden from whoever it hits, name tag and glow included",
+   "slot": 59
+  },
+  {
+   "id": "health_ii_potions",
+   "name": "Splash Health II Potions",
+   "type": "consumable",
+   "price": 4,
+   "text": "+3 Splash Health II Potions",
+   "slot": 60
+  },
+  {
+   "id": "health_potions",
+   "name": "Splash Health Potions",
+   "type": "consumable",
+   "price": 3,
+   "text": "+3 Splash Health Potions",
+   "slot": 61
+  },
+  {
+   "id": "regeneration_ii_potions",
+   "name": "Splash Regeneration II Potions",
+   "type": "consumable",
+   "price": 4,
+   "text": "+3 Splash Regeneration II Potions (10 seconds)",
+   "slot": 62
+  },
+  {
+   "id": "slow_attack_potion",
+   "name": "Splash Slow Attack Potion",
+   "type": "consumable",
+   "price": 3,
+   "text": "Gives Mining Fatigue II, which slows attacks by 20%, for 10 seconds",
+   "slot": 63
+  },
+  {
+   "id": "slowness_potions",
+   "name": "Splash Slowness Potions",
+   "type": "consumable",
+   "price": 3,
+   "text": "+3 Splash Slowness Potions",
+   "slot": 64
+  },
+  {
+   "id": "sticky_bombs",
+   "name": "Sticky Bombs",
+   "type": "consumable",
+   "price": 4,
+   "text": "+2 Sticky Bombs: thrown like splash potions: every enemy within 4 blocks of where one lands can't jump for 10 seconds",
+   "slot": 65
+  },
+  {
+   "id": "strength_potion",
+   "name": "Strength Potion",
+   "type": "consumable",
+   "price": 3,
+   "text": "+1 Strength Potion",
+   "slot": 66
+  },
+  {
+   "id": "speed_potions",
+   "name": "Swiftness Potions",
+   "type": "consumable",
+   "price": 2,
+   "text": "+3 Swiftness Potions",
+   "slot": 67
+  },
+  {
+   "id": "adrenaline",
+   "name": "Adrenaline",
+   "type": "legendary",
+   "price": 3,
+   "text": "Right click to arm. The next time you drop below half health, you get Regeneration III for 5 seconds and Speed II for 10 seconds",
+   "slot": 68
+  },
+  {
+   "id": "blood_sacrifice",
+   "name": "Blood Sacrifice",
+   "type": "legendary",
+   "price": 5,
+   "text": "Right click to drop everyone on your team to 1 health for 10 seconds, with no natural regeneration. Meanwhile, your team's melee hits kill in one blow, whatever the armour. Survivors get their health back afterwards",
+   "slot": 69
+  },
+  {
+   "id": "ender_ambush",
+   "name": "Ender Ambush",
+   "type": "legendary",
+   "price": 6,
+   "text": "Right click to arm. The next time an enemy steals your flag from its base, your whole team is teleported back to your base. Can't be armed while a teammate's Recall is",
+   "slot": 70
+  },
+  {
+   "id": "faster_respawn",
+   "name": "Faster Respawn",
+   "type": "legendary",
+   "price": 3,
+   "text": "Your whole team respawns after 4 seconds instead of 8, for the whole match",
+   "slot": 71
+  },
+  {
+   "id": "flag_block",
+   "name": "Flag Block",
+   "type": "legendary",
+   "price": 5,
+   "text": "Right click while your flag is at its base to stop it being stolen for 30 seconds",
+   "slot": 72
+  },
+  {
+   "id": "flag_swap",
+   "name": "Flag Swap",
+   "type": "legendary",
+   "price": 5,
+   "text": "Right click while your flag is stolen to swap places with it: with the enemy carrying it, or with the flag where it was dropped",
+   "slot": 73
+  },
+  {
+   "id": "invincible",
+   "name": "Invincible",
+   "type": "legendary",
+   "price": 5,
+   "text": "Right click to take no damage for 5 seconds",
+   "slot": 74
+  },
+  {
+   "id": "mace",
+   "name": "Mace",
+   "type": "legendary",
+   "price": 7,
+   "text": "Right click to get a Mace. It breaks after 4 kills",
+   "slot": 75
+  },
+  {
+   "id": "poison_trap",
+   "name": "Poison Trap",
+   "type": "legendary",
+   "price": 4,
+   "text": "Right click to arm. The next time an enemy steals your flag from its base, the base is covered in lingering poison, which only hurts enemies, for 5 seconds",
+   "slot": 76
+  },
+  {
+   "id": "recall",
+   "name": "Recall",
+   "type": "legendary",
+   "price": 4,
+   "text": "Right click to arm. The next time an enemy steals your flag from its base, you're teleported back to your base",
+   "slot": 77
+  },
+  {
+   "id": "remote_return",
+   "name": "Remote Return",
+   "type": "legendary",
+   "price": 4,
+   "text": "Right click while your flag is dropped somewhere to send it straight back to its base. Not while an enemy is carrying it",
+   "slot": 78
+  },
+  {
+   "id": "shrink",
+   "name": "Shrink",
+   "type": "legendary",
+   "price": 3,
+   "text": "Right click to shrink to 0.7x your height for 30 seconds, or until you die",
+   "slot": 79
+  },
+  {
+   "id": "stealthy",
+   "name": "Stealthy",
+   "type": "legendary",
+   "price": 4,
+   "text": "Right click to arm. The next time you steal a flag, you're invisible to enemies for 5 seconds. Attacking someone ends it",
+   "slot": 80
+  },
+  {
+   "id": "tank",
+   "name": "Tank",
+   "type": "legendary",
+   "price": 3,
+   "text": "Right click for 6 extra absorption hearts. They don't come back once lost",
+   "slot": 81
+  },
+  {
+   "id": "totem",
+   "name": "Totem of Undying",
+   "type": "legendary",
+   "price": 5,
+   "text": "Right click to equip a Totem of Undying in your offhand. Whatever was there goes into your inventory",
+   "slot": 82
+  },
+  {
+   "id": "ping",
+   "name": "Ping",
+   "type": "killstreak",
+   "price": 0,
+   "text": "Right click to make every enemy glow for 8 seconds, and show your team their health",
+   "slot": 83
+  },
+  {
+   "id": "resistant",
+   "name": "Resistant",
+   "type": "killstreak",
+   "price": 0,
+   "text": "Right click for Resistance I for 15 seconds",
+   "slot": 84
+  },
+  {
+   "id": "wrath",
+   "name": "Wrath",
+   "type": "killstreak",
+   "price": 0,
+   "text": "Right click to rise 10 blocks and fire a seeking bolt at every enemy, through walls, for high damage. Needs open sky above you, and can't be used while carrying a flag",
+   "slot": 85
+  }
+ ],
+ "hands": [
+  {
+   "name": "Warrior",
+   "cards": [
+    "diamond_sword",
+    "shield",
+    "health_potions",
+    "golden_apples",
+    "totem"
+   ]
+  },
+  {
+   "name": "Archer",
+   "cards": [
+    "diamond_knife",
+    "anti_knockback_bow",
+    "crossbow",
+    "harming_arrows",
+    "flag_block"
+   ]
+  },
+  {
+   "name": "Raider",
+   "cards": [
+    "jump_boost_potions",
+    "speed_potions",
+    "invisibility_potion",
+    "darkness_potions",
+    "stealthy"
+   ]
+  }
+ ]
+}

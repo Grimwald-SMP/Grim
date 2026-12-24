@@ -23,6 +23,14 @@ modcheck:
   default_version: "1.21.11"
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+# ━ GrimCTF stats ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ctf:
+  stats_url: "https://cdn.grimwald.xyz" # the files the stats service writes. /dev after it is the development tree
+  site_url: "https://ctf-stats.grimwald.xyz" # links and pictures
+  server_address: "ctf.grimwald.xyz"
+  apply_url: "https://grimwald.xyz/apply"
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 # ━ Colors ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 colors:
   primary: 0xE86B11
